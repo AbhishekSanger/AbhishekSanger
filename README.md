@@ -1,46 +1,65 @@
 # Abhishek Sanger
 
-### Associate Test Manager at EY GDS | Quality Engineering & AI-Enabled Test Automation
+### Associate Test Manager · EY GDS
+**Quality Engineering | Test Automation | AI-Assisted QA | Enterprise Delivery**
 
-Quality Engineering leader with **11+ years of experience** in automation architecture, test delivery, and enterprise quality governance. I combine hands-on automation engineering with AI-enabled workflows, observability, and data-driven release insights to help teams deliver reliable software at scale.
+Quality engineering leader with 11+ years of experience across test automation, API testing, performance engineering, observability, and release governance.
 
-**EY GDS** — Associate Test Manager · **Jul 2026–Present**  
-**Admiral India** — Senior Automation Engineer → Module Lead · **May 2024–May 2026**
+I build maintainable automation frameworks, improve CI/CD quality gates, and help teams adopt practical, risk-based quality practices. My work combines hands-on engineering with technical leadership, mentoring, and stakeholder alignment.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/abhisheksanger)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:abhisheksanger1994@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abhisheksanger)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhisheksanger1994@gmail.com)
 
 ---
 
+## What I Do
+
+- Design and evolve Playwright and Selenium automation frameworks
+- Build risk-based test strategies and measurable quality gates
+- Validate APIs, microservices, authentication flows, contracts, and event-driven systems
+- Strengthen CI/CD pipelines with repeatable, observable test execution
+- Lead teams through mentoring, automation governance, and release sign-off
+- Explore agent-assisted testing with Playwright MCP and AI workflows
+
 ## Core Skills
 
-| UI & E2E Automation | AI-Enabled QA | API & Performance | Delivery & Leadership |
-|---|---|---|---|
-| Playwright · TypeScript | Playwright MCP | REST · GraphQL | GitHub Actions · Jenkins |
-| Selenium WebDriver · Java | AI-assisted test authoring | OAuth2 · JWT · schema validation | Docker · CI/CD quality gates |
-| **Cucumber · BDD framework** | Agentic test workflows | REST Assured · Postman | Allure · HTML reporting |
-| TestNG · Maven · Gradle | Failure triage · release-risk insights | JMeter · k6 | Test strategy · release governance |
-| Page Objects · parallel execution | Browser exploration | Contract validation | Team mentoring · stakeholder alignment |
+| Automation & Engineering | APIs & Quality | Delivery & Leadership |
+|---|---|---|
+| Playwright · TypeScript · JavaScript | REST · GraphQL · JSON Schema | CI/CD · GitHub Actions · Jenkins |
+| Selenium · Java · TestNG · Cucumber | OAuth2 · JWT · Contract Validation | Docker · Risk-Based Testing |
+| Page Object Model · Parallel Execution | JMeter · k6 · Performance Thresholds | Test Strategy · Release Governance |
+| Playwright MCP · AI-Assisted Testing | Kafka · SQL · DBeaver | Technical Mentoring · Stakeholder Alignment |
+| Traces · Screenshots · Failure Triage | Grafana · Metrics · Alerting | Automation Architecture · Flake Management |
 
-## Observability & Data Engineering
+## Featured Work
 
-- **Monitoring:** Grafana dashboards, metrics, alerting, and application/infrastructure insights
-- **Event streaming:** Apache Kafka topic and event-stream validation; producer/consumer troubleshooting
-- **Data validation:** SQL querying, schema exploration, and result verification with DBeaver
+### [QA Automation Portfolio](https://github.com/AbhishekSanger/qa-automation-portfolio)
 
-## Engineering Focus
+A practical collection of quality engineering projects covering:
 
-- Build maintainable Playwright and Selenium automation architectures with reusable abstractions, parallel execution, and risk-based coverage.
-- Apply **Cucumber and Behavior-Driven Development (BDD)** to express acceptance criteria as readable, collaborative scenarios and support executable specifications.
-- Improve suite reliability through isolated test data, stable locator strategies, deterministic waits, trace-based diagnosis, and clear flake ownership.
-- Use Playwright MCP and AI-assisted workflows for test authoring, browser exploration, failure triage, and release-risk analysis.
-- Strengthen CI/CD decisions with shift-left quality gates, contract validation, performance thresholds, and Grafana-based release evidence.
-- Validate event-driven applications across Kafka topics, producers, consumers, and SQL-backed data checks.
-- Lead QA teams through technical mentoring, automation governance, stakeholder alignment, and release sign-off.
+- Enterprise Playwright and TypeScript automation
+- Selenium, Java, Maven, and TestNG architecture
+- REST and GraphQL microservices validation
+- Performance testing with load and service-level thresholds
+- Agent-assisted browser testing workflows
 
-## Career Progression
+### [Noventiq Login Automation](https://github.com/AbhishekSanger/Noventiq)
 
-| Period | Role and Organization |
+A Playwright automation project demonstrating login validation using:
+
+- JavaScript ES modules
+- Page Object Model design
+- HTML reporting
+- Screenshots and Playwright traces
+- Reusable setup and browser configuration
+
+### [Playwright TypeScript Project](https://github.com/AbhishekSanger/PlaywrightTypescriptProject)
+
+A TypeScript Playwright workspace for browser automation practice and framework expansion.
+
+## Career Experience
+
+| Period | Role |
 |---|---|
 | Jul 2026 – Present | **Associate Test Manager**, EY GDS |
 | May 2024 – May 2026 | **Senior Automation Engineer → Module Lead**, Admiral India |
@@ -48,12 +67,16 @@ Quality Engineering leader with **11+ years of experience** in automation archit
 | Sep 2019 – Mar 2022 | **Senior Quality Analyst**, Evalueserve |
 | Aug 2015 – Sep 2019 | **Test Engineer**, Infosys |
 
-## Featured Project
+## Engineering Principles
 
-- [**Enterprise Playwright TypeScript Framework**](https://github.com/AbhishekSanger/PlaywrightTypescriptProject) — Fixtures, reusable abstractions, parallel sharding, trace artifacts, and CI integration.
+- Build readable, reusable, and maintainable test architectures
+- Prefer resilient locators and isolated test data
+- Use traces and evidence for fast, objective failure diagnosis
+- Automate repeatable risk—not everything that is technically possible
+- Integrate quality decisions into CI/CD rather than separate testing phases
+- Measure suite health, flakiness, execution time, and release evidence
 
-## Contact
+## Let’s Connect
 
 - [LinkedIn](https://linkedin.com/in/abhisheksanger)
 - [Email](mailto:abhisheksanger1994@gmail.com)
-- [Portfolio / Resume](https://www.linkedin.com/in/abhisheksanger)
