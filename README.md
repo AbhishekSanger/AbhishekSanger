@@ -1,34 +1,37 @@
 # Abhishek Sanger
 
-### Associate Test Manager @ EY GDS · Quality Engineering Leader
+### Associate Test Manager at EY GDS | Quality Engineering & AI-Enabled Test Automation
 
-**11+ years** in QA automation, quality engineering and test delivery. I bridge hands-on automation architecture in **Playwright (TypeScript)** and **Selenium (Java)** with test delivery leadership, reliable CI/CD quality gates and measurable release outcomes.
+Quality Engineering leader with **11+ years** of experience across automation architecture, test delivery, and enterprise quality governance. I bridge hands-on Playwright and Selenium engineering with test strategy, delivery leadership, and AI-assisted quality workflows.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/abhisheksanger)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge)](mailto:abhisheksanger1994@gmail.com)
+**EY GDS** — Associate Test Manager · **Jul 2026–Present**  
+**Admiral India** — Senior Automation Engineer → Module Lead · **May 2024–May 2026**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/abhisheksanger)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:abhisheksanger1994@gmail.com)
 
 ---
 
-## Core Expertise
+## Quality Engineering Expertise
 
-| Test Automation | API & Performance | DevOps & CI/CD | Quality Leadership |
+| UI & E2E Automation | AI & Agentic QA | API & Performance | Delivery & Leadership |
 |---|---|---|---|
-| Playwright · TypeScript | REST · GraphQL | Jenkins · GitHub Actions | Test strategy |
-| Selenium WebDriver · Java | REST Assured · Postman | Docker | Release governance |
-| TestNG · Maven · Gradle | OAuth · JWT · Schemas | Allure · HTML reporting | Automation ROI |
-| Page Object Model · Parallel execution | JMeter · k6 | Quality gates · Parallel execution | SDET/QA mentoring |
+| Playwright · TypeScript | Playwright MCP | REST · GraphQL | GitHub Actions · Jenkins |
+| Selenium WebDriver · Java | Agentic test workflows | OAuth2 · JWT · Schemas | Docker · CI/CD quality gates |
+| TestNG · Maven · Gradle | AI-assisted test authoring | REST Assured · Postman | Allure · HTML reporting |
+| Page Objects · Parallel execution | Failure triage & release-risk insights | JMeter · k6 | Test strategy · Release governance |
 
 ## Engineering Impact
 
-- **Accelerate regression delivery** through maintainable UI and API automation, parallel execution and clear release gates.
-- **Improve suite reliability** with isolated test data, deterministic waits, flake triage and root-cause ownership.
-- **Scale automation architecture** through reusable frameworks, page-object abstractions, shared standards and governed templates.
-- **Strengthen quality decisions** with contract checks, schema validation, performance thresholds and evidence-based sign-off.
-- **Lead high-performing teams** through mentoring, technical governance, stakeholder alignment and measurable delivery outcomes.
+- Accelerate regression delivery through maintainable Playwright and Selenium architectures, parallel execution, and risk-based coverage.
+- Improve suite reliability through isolated test data, stable locator strategies, deterministic waits, trace-based diagnosis, and flake ownership.
+- Apply Playwright MCP and AI-assisted workflows to test authoring, browser exploration, failure triage, and release-risk analysis.
+- Strengthen CI/CD decision-making through shift-left quality gates, contract validation, performance thresholds, and release evidence.
+- Lead multi-module QA teams through technical mentoring, automation governance, stakeholder alignment, and release sign-off.
 
-## Career Trajectory
+## Career Progression
 
-| Period | Role and Company |
+| Period | Role and Organization |
 |---|---|
 | Jul 2026 – Present | **Associate Test Manager**, EY GDS |
 | May 2024 – May 2026 | **Senior Automation Engineer → Module Lead**, Admiral India |
@@ -40,13 +43,14 @@
 
 | Repository | Engineering Focus |
 |---|---|
-| [**Playwright + TypeScript Framework**](https://github.com/AbhishekSanger/PlaywrightTypescriptProject) | Maintainable UI automation with reusable page abstractions, fixtures and CI reporting |
-| **Selenium + Java Framework**<br>[Repo Link] | Parallel cross-browser regression with layered, reusable architecture |
-| **API Automation Suite**<br>[Repo Link] | Contract, schema and authentication coverage across REST and GraphQL services |
-| **Performance Testing Harness**<br>[Repo Link] | Load, stress and endurance models with release decision thresholds |
+| [**Playwright MCP Agentic Testing Suite**](https://github.com/AbhishekSanger/[REPO-NAME]) | MCP browser automation, live DOM inspection, autonomous test generation, and AI-assisted exploratory workflows |
+| [**Enterprise Playwright TypeScript Framework**](https://github.com/AbhishekSanger/PlaywrightTypescriptProject) | Fixtures, reusable abstractions, parallel sharding, trace artifacts, and CI reporting |
+| [**Selenium Java Hybrid Framework**](https://github.com/AbhishekSanger/[REPO-NAME]) | Page Object Model, TestNG, Maven/Gradle, cross-browser grids, and parallel execution |
+| [**API & Microservices Automation Harness**](https://github.com/AbhishekSanger/[REPO-NAME]) | REST and GraphQL validation, OAuth2/JWT flows, contract checks, and schema validation |
+| [**Performance & Load Testing Suite**](https://github.com/AbhishekSanger/[REPO-NAME]) | Load, stress, endurance, bottleneck profiling, and evidence-driven performance thresholds |
 
-## Get in Touch
+## Contact
 
-For conversations about quality engineering, test strategy and automation leadership:
-
-[LinkedIn](https://linkedin.com/in/abhisheksanger) · [Email](mailto:abhisheksanger1994@gmail.com) · [Portfolio / Resume](https://www.linkedin.com/in/abhisheksanger)
+- [LinkedIn](https://linkedin.com/in/abhisheksanger)
+- [Email](mailto:abhisheksanger1994@gmail.com)
+- [Portfolio / Resume](https://www.linkedin.com/in/abhisheksanger)
