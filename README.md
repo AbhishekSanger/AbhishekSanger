@@ -1,62 +1,85 @@
 # Abhishek Sanger
 
-**Quality Engineering · Test Architecture · QA Automation**
+### Associate Test Manager @ EY GDS · Quality Engineering Leader
 
-11+ years building automation that makes releases faster and safer, across insurance, banking, FinTech, airlines and hospitality. I work on slow regression cycles, escaped defects and delivery pipelines that need trustworthy quality signals.
+**11+ years** in QA automation, quality engineering and test delivery. I combine test leadership with hands-on automation in **Playwright (TypeScript)** and **Selenium (Java)** to build quality gates that teams can trust at release time.
 
-![Playwright](https://img.shields.io/badge/Playwright-TypeScript-2EAD33?style=flat-square)
-![Selenium](https://img.shields.io/badge/Selenium-Java-43B02A?style=flat-square)
-![API](https://img.shields.io/badge/API-REST%20%7C%20GraphQL-4B6BFB?style=flat-square)
-![JMeter](https://img.shields.io/badge/Performance-JMeter-D22128?style=flat-square)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-Jenkins%20%7C%20GitHub%20Actions-2088FF?style=flat-square)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/abhisheksanger)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge)](mailto:abhisheksanger1994@gmail.com)
 
-[LinkedIn](https://linkedin.com/in/abhisheksanger) · [Email](mailto:abhisheksanger1994@gmail.com) · New Delhi, India · Open to SDET, QA Lead and QA Architect roles (Delhi NCR / remote India)
+---
 
-## Impact
+## Core Competencies
 
-| **40%** | **< 2%** | **35%** | **150+ hrs** |
-|:---:|:---:|:---:|:---:|
-| shorter regression cycles | defect leakage, 4+ years | more test coverage with GenAI/MCP | engineering time saved per quarter |
+**UI and E2E Automation**<br>
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square)
+![Selenium](https://img.shields.io/badge/Selenium_WebDriver-43B02A?style=flat-square)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
+![TestNG](https://img.shields.io/badge/TestNG-555555?style=flat-square)
 
-## Quality Engineering Pillars
+Page Object Model · Screenplay · Maven · Gradle
 
-| Pillar | How I approach it |
+**API and Microservices Testing**<br>
+![REST](https://img.shields.io/badge/REST-4B6BFB?style=flat-square)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square)
+![REST Assured](https://img.shields.io/badge/REST_Assured-4B8B3B?style=flat-square)
+![Postman](https://img.shields.io/badge/Postman%20%2F%20Newman-FF6C37?style=flat-square)
+
+Playwright API · Contract and schema validation · OAuth · JWT
+
+**Performance and Reliability**<br>
+![JMeter](https://img.shields.io/badge/JMeter-D22128?style=flat-square)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square)
+
+Load · Stress · Endurance · Bottleneck profiling
+
+**CI/CD and DevOps**<br>
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square)
+![Allure](https://img.shields.io/badge/Allure-6E40C9?style=flat-square)
+
+Quality gates · Parallel execution · HTML reporting
+
+**Test Leadership and Strategy**<br>
+Test architecture · Automation ROI · Release sign-off · Stakeholder management · QA/SDET mentoring
+
+**AI-Augmented Testing**<br>
+Generative AI · Model Context Protocol (MCP) · Google Vertex AI
+
+## What I Bring to Engineering Teams
+
+- **Faster regression:** a record of **40% shorter regression cycles**.
+- **Contained defect leakage:** sustained **below 2% for 4+ years**.
+- **Broader coverage:** **35% higher test coverage** with GenAI and MCP.
+- **Engineering time returned:** **150+ hours saved per quarter**.
+- **Trustworthy pipelines:** isolate test data, remove timing dependencies and gate releases on clear criteria **[X% fewer flaky failures]**.
+- **Scalable frameworks:** design from first principles with layered architecture, shared standards and mentoring **[a framework you built from scratch and its adoption]**.
+
+## Career Trajectory
+
+**Test Engineer → Senior Quality Analyst → Associate Consultant → Module Lead → Associate Test Manager**
+
+| Period | Role and company |
 |---|---|
-| **Test architecture** | Layered design: tests state intent; page objects, API clients and fixtures hold implementation. Push each check to the lowest layer that can prove it. |
-| **Flake reduction** | Isolated data, web-first assertions and no fixed sleeps. Retries expose flakiness; they don't excuse it. |
-| **Shift-left and CI gating** | Fast checks on every pull request, broader regression on a schedule or before release, with clear pass criteria. |
-| **API reliability** | Validate status, schema, contract, auth and negative paths, not only successful responses. |
-| **Performance** | Agree thresholds first, model realistic load, then trace bottlenecks using latency percentiles, throughput and error rates. |
-| **Mentoring and release quality** | Shared standards, useful code review and risk-based release decisions. |
+| Jul 2026 – Present | **Associate Test Manager**, EY GDS |
+| May 2024 – May 2026 | **Senior Automation Engineer → Module Lead**, Admiral India |
+| Mar 2022 – May 2024 | **Associate Consultant**, HCL Technologies |
+| Sep 2019 – Mar 2022 | **Senior Quality Analyst**, Evalueserve |
+| Aug 2015 – Sep 2019 | **Test Engineer**, Infosys |
 
-## AI-Assisted Quality
+## Featured Repositories
 
-Production experience with AI-augmented testing using Generative AI, Model Context Protocol (MCP) and Google Vertex AI. AI speeds up the work; engineers review the output and own the release decision.
+| Repository | Engineering focus |
+|---|---|
+| [**Playwright + TypeScript Framework**](https://github.com/AbhishekSanger/PlaywrightTypescriptProject) | Maintainable UI tests with page objects, fixtures and CI reporting |
+| **Selenium + Java Framework**<br>[Repo Link] | Parallel cross-browser regression with a layered, reusable design |
+| **API Automation Suite**<br>[Repo Link] | Early detection of contract, schema and auth failures before they reach the UI |
+| **Performance Testing Harness**<br>[Repo Link] | [Performance Tool] workload models with pass/fail thresholds for release decisions |
 
-## Featured Engineering Work
+## Get in Touch
 
-| Repository | What it shows | Stack |
-|---|---|---|
-| [**UI framework**](https://github.com/AbhishekSanger/PlaywrightTypescriptProject) | Page objects, fixtures, data-driven tests, CI and HTML reports | Playwright, TypeScript, GitHub Actions |
-| **Enterprise UI framework** · [X: repo link] | [X: driver management, parallel runs, reporting] | Selenium, Java, TestNG |
-| **API quality suite** · [X: repo link] | [X: schema and contract checks, auth flows, regression] | REST Assured, [X: GraphQL/contract tool] |
-| **Performance harness** · [X: repo link] | [X: load profiles, thresholds, bottleneck report] | JMeter |
+For conversations about quality engineering, test strategy and automation leadership:
 
-## Experience
-
-| Company | Role | Period |
-|---|---|---|
-| **Admiral India** | Senior Automation Engineer → Module Lead | May 2024 – May 2026 |
-| **HCL Technologies** | Associate Consultant | Mar 2022 – May 2024 |
-| **Evalueserve** | Senior Quality Analyst | Sep 2019 – Mar 2022 |
-| **Infosys** | Test Engineer | Aug 2015 – Sep 2019 |
-
-**Also:** UiPath RPA (30% operational overhead savings) · Dashing Debutant award, Admiral India · MCA, BCA
-
-## Current Focus and Standards
-
-- **Building:** [X: one current project and its goal]
-- **Reliable:** every test runs independently and fails with a clear reason
-- **Maintainable:** typed, reviewed test code held to production standards
-- **Observable:** reports, logs and traces that shorten failure triage
-- **Secure:** no secrets or customer data in repositories
+[LinkedIn](https://linkedin.com/in/abhisheksanger) · [Email](mailto:abhisheksanger1994@gmail.com) · [Portfolio Link]
